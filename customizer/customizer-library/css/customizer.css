@@ -1,0 +1,84 @@
+#customize-theme-controls #accordion-section-header_image h3:hover,
+#customize-theme-controls #accordion-panel-topshop-panel-layout h3:hover,
+#customize-theme-controls #accordion-section-topshop-styling h3:hover,
+#customize-theme-controls #accordion-panel-topshop-panel-layout-colors h3:hover,
+#customize-theme-controls #accordion-section-colors h3:hover,
+#customize-theme-controls #accordion-section-topshop-social h3:hover,
+#customize-theme-controls #accordion-section-topshop-website h3:hover,
+#customize-theme-controls #accordion-section-topshop-plugin-support h3:hover {
+    background-color: #006CC9;
+    color: #FFF;
+}
+#accordion-section-topshop-site-seo-section,
+#accordion-section-topshop-panel-layout-section-woocommerce {
+    margin: 8px 0 0;
+}
+#customize-control-blogdescription,
+#customize-control-topshop-header-image-logo-max-width,
+#customize-control-topshop-header-add-tagline,
+#customize-control-topshop-tagline-font-size,
+#customize-control-topshop-title-bottom-margin,
+#customize-control-topshop-disable-google-fonts,
+#customize-control-topshop-site-layout,
+#customize-control-topshop-site-boxed-bg-color,
+#customize-control-topshop-set-container-width,
+#customize-control-topshop-remove-page-title,
+#customize-control-topshop-show-header-top-bar,
+#customize-control-topshop-btt-button,
+#customize-control-background_color,
+#customize-control-topshop-nav-font-size,
+#customize-control-topshop-header-layout,
+#customize-control-topshop-header-font-color,
+#customize-control-topshop-topbar-font-color,
+#customize-control-topshop-footer-font-color,
+#customize-control-topshop-blog-layout,
+#customize-control-topshop-blog-cats,
+#customize-control-topshop-blog-list-image-type,
+#customize-control-topshop-blog-single-leftsidebar,
+#customize-control-topshop-setting-blog-single-full-width,
+#customize-control-topshop-single-remove-title,
+#customize-control-topshop-single-remove-img,
+#customize-control-topshop-single-remove-meta,
+#customize-control-topshop-single-remove-cats-tags,
+#customize-control-topshop-single-remove-pag,
+#customize-control-topshop-woocommerce-products-per-page,
+#customize-control-topshop-seo-site-desc-tag,
+#customize-control-topshop-seo-page-title-tag,
+#customize-control-topshop-seo-blog-post-title-tag,
+#customize-control-topshop-remove-cats-count,
+#customize-control-topshop-header-add-drop-cart,
+#customize-control-topshop-woocommerce-shop-single-leftsidebar,
+#customize-control-topshop-woocommerce-shop-single-fullwidth,
+#customize-control-topshop-body-font-color,
+#customize-control-topshop-heading-font-color,
+#customize-control-topshop-social-bbucket,
+#customize-control-topshop-header-info-text,
+#customize-control-topshop-website-txt-copy,
+#customize-control-topshop-website-error-msg,
+#customize-control-topshop-social-bbucket {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 0 0 25px;
+    margin-bottom: 20px;
+}
+
+#customize-control-topshop-site-loader,
+#customize-control-topshop-slider-cats,
+#customize-control-topshop-blog-leftsidebar,
+#customize-control-topshop-blog-pagination-type,
+#customize-control-topshop-slider-scroll-effect,
+#customize-control-topshop-slider-linkto-post,
+#customize-control-topshop-footer-social-icon-size,
+#customize-control-topshop-header-search,
+#customize-control-topshop-meta-slider-shortcode,
+#customize-control-topshop-header-menu-text,
+#customize-control-topshop-psupport-mega-menu {
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 25px 0 0;
+    margin-top: 20px;
+}
+
+#customize-controls .description,
+.kaira-note-desc {
+	font-size: 11px;
+	opacity: 0.8;
+}

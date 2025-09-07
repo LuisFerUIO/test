@@ -1,0 +1,90 @@
+.topshop-upgrade-page-wrap {
+    
+}
+.clearboth {
+	clear: both;
+}
+.topshop-upgrade-page-inner-wrap {
+	background-color: #fbfbfb;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.04);
+    border-radius: 8px;
+    max-width: 720px;
+    overflow: hidden;
+}
+.topshop-upgrade-page-inner-wrap h3 {
+	margin: 0;
+    padding: 20px 20px 15px;
+    font-size: 22px;
+    font-weight: 400;
+    text-align: center;
+}
+.topshop-upgrade-result-button {
+	display: inline-block;
+	border-radius: 3px;
+	border: 1px solid rgba(0, 0, 0, 0.4);
+	box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset !important;
+	margin: 0;
+	padding: 9px 10px 10px;
+    min-width: 160px;
+	text-align: center;
+	font-size: 14px;
+	background-color: #006CC9;
+	color: #FFF !important;
+	text-decoration: none !important;
+}
+.topshop-upgrade-result-button:hover {
+	background-color: #0952A9;
+}
+
+.topshop-upgrade-block {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+	padding: 20px;
+}
+.topshop-upgrade-block-alt {
+	background-color: #f3f3f3;
+}
+.topshop-upgrade-block:after {
+	display: block;
+	content: '';
+	clear: both;
+}
+.topshop-upgrade-block-left {
+	width: 65%;
+	float: left;
+	padding: 10px 20px 0 0;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+.topshop-upgrade-block-right {
+	width: 35%;
+    float: right;
+    text-align: right;
+    padding: 10px 5px;
+    box-sizing: border-box;
+}
+
+.topshop-upgrade-p {
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin: 0;
+    padding: 0 20px 25px;
+    font-size: 15px;
+    text-align: center;
+}
+.topshop-upgrade-p strong {
+	color: #000;
+}
+.topshop-upgrade-p strong,
+.topshop-upgrade-p a {
+    font-size: 17px;
+}
+.topshop-upgrade-footer {
+	background-color: #72777c;
+    padding: 6px 10px 7px;
+    text-align: center;
+    color: #FFF;
+    font-size: 11px;
+}
+.topshop-upgrade-footer a {
+	color: inherit;
+}

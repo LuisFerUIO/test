@@ -1,0 +1,125 @@
+<?php global $woocommerce; ?>
+
+<?php if( get_theme_mod( 'topshop-show-header-top-bar', customizer_library_get_default( 'topshop-show-header-top-bar' ) ) ) : ?>
+    
+    <div class="site-top-bar border-bottom">
+        <div class="site-container">
+            
+            <div class="site-top-bar-left">
+                
+                <?php do_action ( 'topshop_inside_top_bar_left_left' ); ?>
+                
+                <?php wp_nav_menu( array( 'theme_location' => 'top-bar', 'fallback_cb' => false, 'depth'  => 1 ) ); ?>
+                
+                <?php do_action ( 'topshop_inside_top_bar_left_right' ); ?>
+                
+            </div>
+            <div class="site-top-bar-right">
+                
+                <?php do_action ( 'topshop_inside_top_bar_right_left' ); ?>
+                
+                <div class="site-top-bar-left-text"><?php echo wp_kses_post( get_theme_mod( 'topshop-header-info-text', 'Call Us: 082 444 BOOM' ) ) ?></div>
+                
+                <?php do_action ( 'topshop_inside_top_bar_right_right' ); ?>
+                
+            </div>
+            <div class="clearboth"></div>
+            
+            <?php if ( get_theme_mod( 'topshop-header-search' ) ) : ?>
+                <div class="search-block">
+                    <?php if ( get_theme_mod( 'topshop-search-shortcode' ) ) : ?>
+                        <?php echo do_shortcode( sanitize_text_field( get_theme_mod( 'topshop-search-shortcode' ) ) ); ?>
+                    <?php else : ?>
+                        <?php get_search_form(); ?>
+                    <?php endif; ?>
+                </div>
+            <?php endif; ?>
+            
+        </div>
+        
+    </div>
+
+<?php endif; ?>
+
+<div class="site-container">
+    
+    <div class="site-header-left">
+        
+        <?php
+        $site_title_tag = get_theme_mod( 'topshop-seo-site-title-tag', customizer_library_get_default( 'topshop-seo-site-title-tag' ) );
+        $site_desc_tag = get_theme_mod( 'topshop-seo-site-desc-tag', customizer_library_get_default( 'topshop-seo-site-desc-tag' ) );
+        if ( get_header_image() ) :
+            $title_back = get_theme_mod( 'topshop-header-add-title', customizer_library_get_default( 'topshop-header-add-title' ) );
+            $tagline_back = get_theme_mod( 'topshop-header-add-tagline', customizer_library_get_default( 'topshop-header-add-tagline' ) ); ?>
+
+            <?php echo ( $title_back || $tagline_back ) ? '<div class="site-logo-block">' : ''; ?>
+                
+                <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="site-logo-img" title="<?php echo esc_attr( get_bloginfo( 'name', 'display' ) ); ?>"><img src="<?php esc_url( header_image() ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ) ?>" /></a>
+                
+                <?php echo ( $title_back || $tagline_back ) ? '<div class="site-logo-block-inner">' : ''; ?>
+                    <?php if ( $title_back ) : ?>
+                        <h<?php echo esc_attr( $site_title_tag ); ?> class="site-title"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" title="<?php echo esc_attr( get_bloginfo( 'name', 'display' ) ); ?>"><?php bloginfo( 'name' ); ?></a></h<?php echo esc_attr( $site_title_tag ); ?>>
+                    <?php endif; ?>
+                    
+                    <?php if ( $tagline_back ) : ?>
+                    <h<?php echo esc_attr( $site_desc_tag ); ?> class="site-description"><?php bloginfo( 'description' ); ?></h<?php echo esc_attr( $site_desc_tag ); ?>>
+                    <?php endif; ?>
+                <?php echo ( $title_back || $tagline_back ) ? '</div>' : ''; ?>
+
+            <?php echo ( $title_back || $tagline_back ) ? '</div>' : ''; ?>
+        <?php else : ?>
+            <h<?php echo esc_attr( $site_title_tag ); ?> class="site-title"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" title="<?php echo esc_attr( get_bloginfo( 'name', 'display' ) ); ?>"><?php bloginfo( 'name' ); ?></a></h<?php echo esc_attr( $site_title_tag ); ?>>
+            <h<?php echo esc_attr( $site_desc_tag ); ?> class="site-description"><?php bloginfo( 'description' ); ?></h<?php echo esc_attr( $site_desc_tag ); ?>>
+        <?php endif; ?>
+        
+    </div><!-- .site-branding -->
+    
+    <div class="site-header-right">
+        
+        <?php get_template_part( '/templates/social-links' ); ?>
+        
+    </div>
+    <div class="clearboth"></div>
+    
+</div>
+
+<?php if ( get_theme_mod( 'topshop-psupport-mega-menu', customizer_library_get_default( 'topshop-psupport-mega-menu' ) ) ) : ?>
+    <nav id="site-navigation" class="main-navigation-mm" role="navigation">
+        <?php wp_nav_menu( array( 'theme_location' => 'primary' ) ); ?>
+    </nav><!-- #site-navigation -->
+<?php else : ?>
+    <nav id="site-navigation" class="main-navigation <?php echo ( get_theme_mod( 'topshop-sticky-header', false ) ) ? sanitize_html_class( 'header-stick' ) : ''; ?>" role="navigation">
+        <button class="header-menu-button"><i class="fas fa-bars"></i><span><?php esc_html_e( get_theme_mod( 'topshop-header-menu-text', 'MENU' ) ); ?></span></button>
+        <div id="main-menu" class="main-menu-container">
+            <div class="main-menu-inner">
+                <div class="site-container">
+                    <?php wp_nav_menu( array( 'theme_location' => 'primary' ) ); ?>
+                    
+                    <?php if ( topshop_is_woocommerce_activated() ) : ?>
+                        <?php if ( !get_theme_mod( 'topshop-header-remove-cart', false ) ) : ?>
+                            <div class="header-cart">
+                                <a class="header-cart-contents" href="<?php echo esc_url( wc_get_cart_url() ); ?>" title="<?php esc_attr_e( 'View your shopping cart', 'topshop' ); ?>">
+                                    <span class="header-cart-amount">
+                                        <?php echo sprintf( _n( '(%d)', '(%d)', WC()->cart->get_cart_contents_count(), 'topshop' ), WC()->cart->get_cart_contents_count() ); ?><span> - <?php echo wp_kses_data( WC()->cart->get_cart_subtotal() ); ?></span>
+                                    </span>
+                                    <span class="header-cart-checkout <?php echo ( WC()->cart->get_cart_contents_count() > 0 ) ? sanitize_html_class( 'cart-has-items' ) : ''; ?>">
+                                        <i class="fas <?php echo ( get_theme_mod( 'topshop-cart-icon' ) ) ? sanitize_html_class( get_theme_mod( 'topshop-cart-icon' ) ) : sanitize_html_class( 'fa-shopping-cart' ); ?>"></i>
+                                    </span>
+                                </a>
+                                
+                                <?php if ( get_theme_mod( 'topshop-header-add-drop-cart' ) ) : ?>
+                                    <div class="site-header-cart">
+                                        <?php the_widget( 'WC_Widget_Cart', 'title=' ); ?>
+                                    </div>
+                                <?php endif; ?>
+                            </div>
+                        <?php endif; ?>
+                    <?php endif; ?>
+                    
+                    <div class="clearboth"></div>
+                </div>
+                <button class="main-menu-close"><i class="fas fa-angle-right"></i><i class="fas fa-angle-left"></i></button>
+            </div>
+        </div>
+    </nav><!-- #site-navigation -->
+<?php endif; ?>

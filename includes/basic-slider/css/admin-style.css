@@ -1,0 +1,531 @@
+/*
+ * Admin Styling
+ */
+#topshop-meta-slides-group > .inside {
+	margin: 0;
+    padding: 0;
+}
+.topshop-shortcode-meta-box {
+    display: flex;
+    margin: 20px 0 15px;
+    position: relative;
+}
+.topshop-shortcode-meta-box input {
+    flex: 1;
+    margin: 0;
+    padding: 2px 5px 5px 8px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-right: 0;
+    background-color: #f1f1f1;
+    color: #383838;
+    font-family: monospace;
+    font-size: 14px;
+    outline: none;
+    box-shadow: none;
+}
+.topshop-shortcode-copy {
+    width: 30px;
+    text-align: center;
+    font-size: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-left: 0;
+    background-color: #f1f1f1;
+    color: #8a8a8a;
+    padding: 2px 0 0;
+    cursor: pointer;
+}
+.topshop-shortcode-copy::before {
+    font-family: 'Dashicons';
+    content: "\f105";
+}
+.topshop-shortcode-meta-box:hover .topshop-shortcode-copy {
+    color: #333;
+}
+.topshop-copied {
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    width: 100%;
+    font-size: 12px;
+    text-align: center;
+    color: #929292;
+    opacity: 0;
+    -webkit-transition: opacity 0.3s ease 0s;
+    -moz-transition: opacity 0.3s ease 0s;
+    -ms-transition: opacity 0.3s ease 0s;
+    -o-transition: opacity 0.3s ease 0s;
+    transition: opacity 0.3s ease 0s;
+}
+.topshop-shortcode-meta-box.topshop-shortcode-added .topshop-copied {
+    opacity: 1;
+}
+
+/* ---- Admin tabs & Content ---- */
+.topshopsl-tabs {
+    display: flex;
+    background-color: #f1f1f1;
+    border-top: solid 1px #d4d4d4;
+    /* border-left: solid 1px #d4d4d4; */
+    border-bottom: solid 1px #d4d4d4;
+    padding: 6px 6px 0;
+    margin: 0;
+}
+.topshopsl-tabs li {
+    list-style: none;
+    border: 1px solid #e0e0e0;
+    border-bottom: 0;
+    border-radius: 3px 3px 0 0;
+    outline: none;
+    margin: 0 0 -1px;
+    padding: 0;
+    flex: 1;
+}
+.topshopsl-tabs li a {
+    display: block;
+    border-bottom: solid 1px #e0e0e0;
+    background-color: #f5f5f5;
+    border-radius: 3px 3px 0 0;
+    text-decoration: none;
+    outline: none;
+    padding: 6px 10px 8px;
+    font-size: 13px;
+    color: #989898;
+    cursor: pointer;
+}
+.topshopsl-tabs li a.active {
+    background-color: #FFF;
+    border-bottom: solid 1px #FFF;
+    color: #0072a5;
+}
+.topshopsl-tab-content {
+    display: none;
+    clear: both;
+    width: 100%;
+    padding: 15px;
+    min-height: 215px;
+    box-sizing: border-box;
+}
+.topshopsl-tab-content.active {
+    display: block;
+}
+.topshopsl-tab-content .wp-editor-wrap {
+    margin: 8px 0 12px;
+}
+.topshopsl-tab-content h4 {
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    margin: 5px 0 0;
+    padding: 10px 0 0;
+    font-size: 14px;
+}
+/* ---- Admin tabs & Content ---- */
+/* ---- Range Input ---- */
+.topshopsl-range-row {
+    display: flex;
+    align-items: center;
+    width: 88%;
+    margin: 0 auto;
+}
+.topshopsl-range-row input {
+    width: 100%;
+}
+.topshopsl-range-row span {
+    flex: 1;
+}
+.topshopsl-range-row .topshopsl-range-no {
+    max-width: 25px;
+    text-align: center;
+}
+.topshopsl-range-row .topshopsl-range-val {
+    max-width: 32px;
+    box-shadow: -1px 0 0 rgba(0, 0, 0, 0.1);
+    text-align: right;
+    color: #9e9e9e;
+    font-size: 15px;
+    margin: 0 0 0 10px;
+}
+/* ---- Range Input ---- */
+
+.topshop-admin-slider-wrap table td {
+	box-shadow: 0 1px 0 #eee;
+    padding: 0 1px;
+    text-align: center;
+}
+.topshop-admin-slider-wrap .topshop-list-sort {
+	box-shadow: 0 1px 0 #eee, 1px 0 0 #eee;
+    cursor: move;
+    padding: 10px;
+}
+.topshop-list-sort .dashicons {
+	color: #cacaca;
+	-webkit-transition: color 0.3s ease 0s;
+    -moz-transition: color 0.3s ease 0s;
+    -ms-transition: color 0.3s ease 0s;
+    -o-transition: color 0.3s ease 0s;
+    transition: color 0.3s ease 0s;
+}
+.topshop-list-group-item:hover .topshop-list-sort .dashicons {
+	color: #111;
+}
+.topshop-list-group-item {
+    -webkit-transition: box-shadow 0.3s ease 0s;
+    -moz-transition: box-shadow 0.3s ease 0s;
+    -ms-transition: box-shadow 0.3s ease 0s;
+    -o-transition: box-shadow 0.3s ease 0s;
+    transition: box-shadow 0.3s ease 0s;
+}
+.ui-sortable-placeholder {
+    visibility: visible !important;
+    background-color: #b9b9b9;
+}
+.topshop-list-group-item.ui-sortable-helper {
+    background-color: #f7f7f7;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+.topshop-admin-slider-wrap .topshop-list-img {
+	box-shadow: 0 1px 0 #eee, 1px 0 0 #eee;
+}
+.topshop-list-group-item input,
+.topshop-list-group-item textarea {
+    width: 88%;
+    box-shadow: none;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    border-radius: 3px;
+    margin: 5px 0 5px;
+    padding: 8px 10px;
+    outline: none;
+}
+.topshop-list-group-item input:focus,
+.topshop-list-group-item textarea:focus {
+	box-shadow: none;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+.topshop-list-title-txt {
+    width: 65%;
+}
+.topshop-admin-slider-wrap .topshop-list-x {
+	box-shadow: 0 1px 0 #eee, -1px 0 0 #eee;
+    width: 40px;
+    color: #a5a5a5;
+}
+.topshop-list-x .dashicons {
+	color: #cacaca;
+	-webkit-transition: color 0.3s ease 0s;
+    -moz-transition: color 0.3s ease 0s;
+    -ms-transition: color 0.3s ease 0s;
+    -o-transition: color 0.3s ease 0s;
+    transition: color 0.3s ease 0s;
+}
+.topshop-list-group-item:hover .topshop-list-x .dashicons {
+	color: #111;
+}
+.topshop-list-x .dashicons.dashicons-no:hover {
+	 color: #e82109;
+}
+
+.topshop-admin-slider-btn {
+    text-align: right;
+    padding: 20px;
+}
+.topshop-admin-setting-wrap {
+    padding: 10px 0 0;
+}
+.topshop-admin-setting-block {
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+    margin: 0 0 15px;
+    padding: 0 0 16px;
+}
+.topshop-admin-setting-block-last {
+    box-shadow: none;
+    margin: 0 0 10px;
+    padding: 0;
+}
+.topshop-admin-setting-block h4 {
+    margin: 0 0 10px;
+    padding: 0;
+    font-size: 14px;
+}
+.topshop-admin-setting-block input[type=number],
+.topshop-admin-setting-block select {
+    width: 100%;
+}
+.topshop-admin-setting-block label {
+    position: relative;
+    top: -2px;
+}
+
+.topshop-media-upload-input {
+	display: none;
+}
+.topshop-media-preview {
+	display: inline-block;
+	position: relative;
+	display: none;
+	max-width: 80%;
+}
+.topshop-media-preview-del {
+	position: absolute;
+    top: 5px;
+    right: 5px;
+    z-index: 4;
+    background-color: #FFF;
+    padding: 4px 4px 5px;
+    border-radius: 50%;
+    width: 18px;
+    height: 17px;
+    text-align: center;
+    color: #909090;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+    font-size: 18px;
+    cursor: pointer;
+    opacity: 0;
+    -webkit-transition: opacity 0.3s ease 0s;
+    -moz-transition: opacity 0.3s ease 0s;
+    -ms-transition: opacity 0.3s ease 0s;
+    -o-transition: opacity 0.3s ease 0s;
+    transition: opacity 0.3s ease 0s;
+}
+.topshop-media-preview:hover .topshop-media-preview-del {
+	opacity: 1;
+}
+.topshop-media-preview-del:hover {
+	color: #111;
+}
+.topshop-media-preview-img {
+	max-width: 100%;
+	height: auto;
+}
+.topshop-media-has-img .topshop-media-preview {
+    display: inline-block;
+    padding: 20px;
+}
+.topshop-media-has-img .topshop-media-upload-btn {
+	display: none;
+}
+.topshop-list-link select,
+.topshopsl-tab-content.styling select {
+	display: inline-block;
+    vertical-align: top;
+    width: 22%;
+    box-shadow: none;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    border-radius: 3px;
+    padding: 5px;
+    height: 46px;
+    margin: 5px 0;
+}
+.topshopsl-tab-content.styling select {
+    width: 88%;
+}
+.topshop-list-link-input {
+	display: inline-block;
+	vertical-align: top;
+	width: 65%;
+	min-height: 10px;
+}
+.topshop-list-group-item .topshop-slide-link,
+.topshop-list-group-item .topshop-slide-btntxt {
+	width: 100%;
+    display: none;
+    margin: 5px 0 0;
+}
+.topshopsl-txt {
+    text-align: left;
+    margin: 0 auto;
+    width: 88%;
+    font-size: 14px;
+}
+
+.topshop-slider-demo {
+    background-color: #f1f1f1;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 0 3px rgba(0, 0, 0, 0.1);
+    position: relative;
+    margin: -5px 0 15px;
+}
+.topshop-slider-demo-prev,
+.topshop-slider-demo-next {
+    background: none;
+    position: absolute;
+    top: 0;
+    line-height: 40px;
+    margin: 0;
+    padding: 0;
+    width: 50%;
+    height: 100%;
+    text-align: center;
+    cursor: pointer;
+    z-index: 9;
+}
+.topshop-slider-demo-prev {
+    left: 0;
+}
+.topshop-slider-demo-next {
+    right: 0;
+}
+.topshop-slider-demo-prev::after,
+.topshop-slider-demo-next::after {
+    font-family: "Dashicons";
+    font-weight: 900;
+    color: #000;
+    position: absolute;
+    top: 50%;
+    margin: -28px 0 0;
+    padding: 2px 4px 0;
+}
+.topshop-slider-demo-prev::after {
+    left: 8px;
+}
+.topshop-slider-demo-next::after {
+    right: 8px;
+}
+/* -------- Slider Designs -------- */
+/* ---- Default ---- */
+.topshop-slide-style-default .topshop-slider-demo-prev::after,
+.topshop-slide-style-default .topshop-slider-demo-next::after {
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+    font-size: 28px;
+}
+.topshop-slide-style-default .topshop-slider-demo-prev::after {
+    content: "\f341";
+}
+.topshop-slide-style-default .topshop-slider-demo-next::after {
+    content: "\f345";
+}
+/* ---- Round ---- */
+.topshop-slide-style-round .topshop-slider-demo-prev::after,
+.topshop-slide-style-round .topshop-slider-demo-next::after {
+    background-color: #000;
+    border-radius: 50%;
+    color: #FFF;
+    font-size: 18px;
+}
+.topshop-slide-style-round .topshop-slider-demo-prev::after {
+    content: "\f340";
+    padding: 2px 10px 0;
+}
+.topshop-slide-style-round .topshop-slider-demo-next::after {
+    content: "\f344";
+    padding: 2px 10px 0;
+}
+/* ---- Square ---- */
+.topshop-slide-style-square .topshop-slider-demo-prev::after,
+.topshop-slide-style-square .topshop-slider-demo-next::after {
+    background-color: #000;
+    color: #FFF;
+    font-size: 18px;
+    padding: 2px 10px;
+}
+.topshop-slide-style-square .topshop-slider-demo-prev::after {
+    content: "\f340";
+}
+.topshop-slide-style-square .topshop-slider-demo-next::after {
+    content: "\f344";
+}
+/* -------- Slider Designs -------- */
+
+.topshop-slider-demo-box {
+    background-image: url(https://gutentheme.org/wp-content/themes/gutenkaira/images/demo/slider_default_01.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 90px;
+    padding: 30px 0 0;
+}
+.topshop-slider-demo-box-inner {
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 14px 10px;
+    color: #565656;
+    max-width: 100px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+.topshop-slider-demo-pager {
+    bottom: 10px;
+    height: 15px;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+}
+.topshop-slider-demo-pager a.selected span {
+    background-color: #000;
+    position: relative;
+}
+.topshop-slider-demo-pager a {
+    display: inline-block;
+    vertical-align: middle;
+    padding: 3px 2px;
+}
+.topshop-slider-demo-pager span {
+    border: 1px solid #000;
+    border-radius: 8px;
+    display: inline-block;
+    height: 12px;
+    line-height: 0;
+    overflow: hidden;
+    text-indent: -100px;
+    width: 12px;
+}
+
+/* -------- Slider Colors -------- */
+/* ---- Dark ---- */
+.topshop-slider-dark .topshop-slider-demo-box-inner {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #FFF;
+}
+.topshop-slide-style-round.topshop-slider-dark .topshop-slider-demo-prev::after,
+.topshop-slide-style-round.topshop-slider-dark .topshop-slider-demo-next::after,
+.topshop-slide-style-square.topshop-slider-dark .topshop-slider-demo-prev::after,
+.topshop-slide-style-square.topshop-slider-dark .topshop-slider-demo-next::after,
+.topshop-slider-dark .topshop-slider-demo-pager a.selected span {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.topshop-slider-dark .topshop-slider-demo-pager span {
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+.topshop-slide-style-default.topshop-slider-dark .topshop-slider-demo-prev::after,
+.topshop-slide-style-default.topshop-slider-dark .topshop-slider-demo-next::after {
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5);
+}
+.topshop-slide-style-default.topshop-slider-dark .topshop-slider-demo-prev::after,
+.topshop-slide-style-default.topshop-slider-dark .topshop-slider-demo-next::after {
+    color: rgba(0, 0, 0, 0.5);
+}
+.topshop-slide-style-round.topshop-slider-dark .topshop-slider-demo-prev::after,
+.topshop-slide-style-round.topshop-slider-dark .topshop-slider-demo-next::after,
+.topshop-slide-style-square.topshop-slider-dark .topshop-slider-demo-prev::after,
+.topshop-slide-style-square.topshop-slider-dark .topshop-slider-demo-next::after {
+    color: #FFF;
+}
+
+/* ---- Light ---- */
+.topshop-slider-light .topshop-slider-demo-box-inner {
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #000;
+}
+.topshop-slide-style-round.topshop-slider-light .topshop-slider-demo-prev::after,
+.topshop-slide-style-round.topshop-slider-light .topshop-slider-demo-next::after,
+.topshop-slide-style-square.topshop-slider-light .topshop-slider-demo-prev::after,
+.topshop-slide-style-square.topshop-slider-light .topshop-slider-demo-next::after,
+.topshop-slider-light .topshop-slider-demo-pager a.selected span {
+    background-color: rgba(255, 255, 255, 0.6);
+}
+.topshop-slider-light .topshop-slider-demo-pager span {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+.topshop-slide-style-default.topshop-slider-light .topshop-slider-demo-prev::after,
+.topshop-slide-style-default.topshop-slider-light .topshop-slider-demo-next::after {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+.topshop-slide-style-default.topshop-slider-light .topshop-slider-demo-prev::after,
+.topshop-slide-style-default.topshop-slider-light .topshop-slider-demo-next::after {
+    color: rgba(255, 255, 255, 0.6);
+}
+.topshop-slide-style-round.topshop-slider-light .topshop-slider-demo-prev::after,
+.topshop-slide-style-round.topshop-slider-light .topshop-slider-demo-next::after,
+.topshop-slide-style-square.topshop-slider-light .topshop-slider-demo-prev::after,
+.topshop-slide-style-square.topshop-slider-light .topshop-slider-demo-next::after {
+    color: rgba(0, 0, 0, 0.5);
+}
+/* -------- Slider Colors -------- */
